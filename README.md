@@ -1,16 +1,20 @@
-## Hi there 👋
+# 💜 Olá! Eu sou Karla Alves
 
-<!--
-**KarlaAlves2024/KarlaAlves2024** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👩‍🏫 Professora de Tecnologia | Desenvolvedora em Aprendizado
 
-Here are some ideas to get you started:
+Seja bem-vindo(a) ao meu GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sou professora de Tecnologia e utilizo este espaço para compartilhar projetos, atividades, estudos e experiências na área de programação e desenvolvimento de software.
+
+💜 Tecnologias e Linguagens
+☕ Java — Programação e desenvolvimento de aplicações.
+💜 TechSenior — Estudos e desenvolvimento de projetos.
+🚀 Atualmente estou
+📚 Aprimorando meus conhecimentos em programação.
+💻 Desenvolvendo projetos e atividades práticas.
+🧠 Explorando novas tecnologias e ferramentas.
+✨ Compartilhando conhecimentos e experiências.
+
+💜 Aprender, ensinar e evoluir através da tecnologia!
+
+
